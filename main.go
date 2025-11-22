@@ -1,9 +1,11 @@
+/*
+Copyright © 2025 NAME HERE <EMAIL ADDRESS>
+
+*/
 package main
 
-import (
-	"fmt"
-)
+import "github.com/zoldyzdk/pomotui/cmd"
 
 func main() {
-	fmt.Println("Started!!")
+	cmd.Execute()
 }
